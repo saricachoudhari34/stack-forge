@@ -1,0 +1,13 @@
+target,model,mae,rmse,r2,fit_seconds,selected
+revenue,persistence (reference),9187526.179104,16173249.173788,0.949060,0.00,0
+revenue,linear_regression,45397083.134733,63181660.339790,0.222589,0.02,0
+revenue,random_forest,14072498.262810,20969931.186953,0.914363,0.21,1
+revenue,xgboost,14543176.201493,24052177.254004,0.887338,1.14,0
+customers,persistence (reference),94.029851,114.541265,0.981226,0.00,0
+customers,linear_regression,468.704259,556.739299,0.556462,0.01,0
+customers,random_forest,221.955132,354.022423,0.820655,0.21,1
+customers,xgboost,188.639398,378.014246,0.795524,0.16,0
+churnRate,persistence (reference),0.010231,0.024003,0.538131,0.00,0
+churnRate,linear_regression,0.073291,0.081564,-4.332969,0.00,0
+churnRate,random_forest,0.014591,0.029114,0.320516,0.20,0
+churnRate,xgboost,0.014076,0.028664,0.341379,0.17,1

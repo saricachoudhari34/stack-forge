@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Brevio">
+  <rect width="64" height="64" rx="16" fill="#7c3aed"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(12 12) scale(1.667)">
+    <path d="M12 3 3 7.5l9 4.5 9-4.5z"/>
+    <path d="M3 12l9 4.5 9-4.5"/>
+    <path d="M3 16.5 12 21l9-4.5"/>
+  </g>
+</svg>
